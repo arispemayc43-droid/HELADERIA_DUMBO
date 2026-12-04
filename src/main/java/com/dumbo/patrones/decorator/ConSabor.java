@@ -10,6 +10,7 @@ public class ConSabor extends CopaDecorator {
     public ConSabor(Copa copa, String sabor) {
         super(copa);
         this.sabor = sabor;
+    }
 
 
 
