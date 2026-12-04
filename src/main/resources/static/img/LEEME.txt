@@ -1,0 +1,1 @@
+Coloca aquí tus fotos reales: hero.jpg, h1..h4.jpg, p1..p4.jpg, c1..c6.jpg (id del producto). Si no existen, se usa una foto de Unsplash o un emoji.

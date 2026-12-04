@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+.vscode/
+HELP.md
+src/main/resources/application-local.properties
