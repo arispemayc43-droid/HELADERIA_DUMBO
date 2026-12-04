@@ -10,7 +10,7 @@ public class ConSabor extends CopaDecorator {
     public ConSabor(Copa copa, String sabor) {
         super(copa);
         this.sabor = sabor;
-    }
+
 
     @Override public BigDecimal precio() { return copa.precio(); }
     @Override public String descripcion() { return copa.descripcion() + ", " + sabor; }
